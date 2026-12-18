@@ -35,18 +35,3 @@ python scripts/validate_skills.py
 ```
 
 GitHub Actions запускает эти проверки при push и pull request. Валидатор проверяет YAML, имена папок, описания и ссылки каталога. Проверка поведения скиллов в реальном агенте выполняется отдельно.
-
-## Публикация на GitHub
-
-Создай пустой репозиторий на GitHub. В корне этой папки выполни команды, подставив URL созданного репозитория.
-
-```bash
-git init -b main
-git add .
-git status
-git commit -m "Initial skills collection"
-git remote add origin https://github.com/OWNER/REPOSITORY.git
-git push -u origin main
-```
-
-Перед коммитом проверь список файлов в git status. Типовые локальные настройки и файлы секретов исключены через .gitignore. Проверь остальные файлы вручную. Для распространения коллекции выбери лицензию и добавь файл LICENSE с её текстом.
