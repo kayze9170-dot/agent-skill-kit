@@ -1,0 +1,25 @@
+# Локальные настройки агентов и учётные данные
+.agents/
+.codex/
+.aws/
+.claude/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Редакторы и ОС
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
